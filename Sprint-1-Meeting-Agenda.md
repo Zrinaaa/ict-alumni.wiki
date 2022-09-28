@@ -17,3 +17,6 @@ General Items:
 3. Findout team strength and weakness
 4. Show how to push and commit in Github
 5. Go over sample GitHub wiki to understand how to perform documentation
+
+
+Prepared by: Asif-uz-Zaman
