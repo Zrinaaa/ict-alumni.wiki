@@ -10,15 +10,20 @@ Discussions:
 * Decide Sprint Backlog.
 
 Everyone should complete the frontend part of the application as below-
-Rodshi - Homepage
-         Login
-         Registration
-Zarin - New and Events
-        Job Opportunity
-        Alumni Directory
-        Update Profile
-        About Us
-        Notices
-        Alumni Profiles(10)
-        Blood
+Rodshi - 
+1. Homepage
+2. Login
+3. Registration
+Zarin - 
+1. New and Events
+2. Job Opportunity
+3. Alumni Directory
+4. Update Profile
+5. About Us
+6. Notices
+7. Alumni Profiles(10)
+8. Blood
+
+
+
 Prepared By: Zarin Rafa
