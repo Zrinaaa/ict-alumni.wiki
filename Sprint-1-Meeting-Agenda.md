@@ -19,4 +19,4 @@ General Items:
 5. Go over sample GitHub wiki to understand how to perform documentation
 
 
-Prepared by: Asif-uz-Zaman
+Prepared by: Md. Asif-uz-Zaman
