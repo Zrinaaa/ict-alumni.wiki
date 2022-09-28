@@ -1,6 +1,6 @@
 Date/Location: 16-Sep-2022, ZOOM
 
-Attendees: Zarin Rafa, Habiba Raisa, Musarrat Sazzad, Asif-uz-zaman, Faizur Rahman
+Attendees: Zarin Rafa, Fairooz Raisa, Musarrat Sazzad, Md. Asif-uz-zaman, Faizur Rahman
 
 Start Time: 10:30 PM
 
