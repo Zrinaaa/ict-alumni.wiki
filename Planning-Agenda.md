@@ -1,4 +1,4 @@
-Date/Location: 14-September-2022 at 08:00 PM in ZOOM
+Date/Location: 14-September-2022 at 10:00 PM in ZOOM
 
 Information Updates/Reminders
 
