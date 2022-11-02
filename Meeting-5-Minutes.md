@@ -1,7 +1,14 @@
-Date/Location: 20-Oct-2022, ZOOM
+Date/Location: 20-Oct-2022
+
+Location: ZOOM
+
 Attendees: Zarin Rafa, Fairooz Raisa, Asifuzzaman, Musarrat Rodshi, Faizur Rahman
+
 Start Time: 10:00 PM
+
 End Time: 11:30 PM
+
+
 
 Decisions to be taken:
 
